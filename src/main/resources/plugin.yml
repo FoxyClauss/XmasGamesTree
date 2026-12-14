@@ -1,0 +1,6 @@
+name: XmasGames
+version: '${version}'
+
+main: org.foxyclaus.xmas.XmasGames
+api-version: '1.21.1'
+load: POSTWORLD
