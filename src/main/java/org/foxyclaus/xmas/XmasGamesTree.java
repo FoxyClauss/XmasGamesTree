@@ -1,7 +1,7 @@
 package org.foxyclaus.xmas;
 import org.bukkit.plugin.java.JavaPlugin;
 
-public final class XmasGames extends JavaPlugin {
+public final class XmasGamesTree extends JavaPlugin {
     @Override
     public void onEnable() {
         TreeSchematics.init(getDataFolder(), getLogger());
