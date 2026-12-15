@@ -12,10 +12,6 @@ public final class XmasGamesTree extends JavaPlugin {
         chests.load();
         getCommand("xmas").setExecutor(new XmasCommand(manager, chests));
 
-        getCommand("ping").setExecutor((sender, command, label, args) -> {
-            sender.sendMessage("pong");
-            return true;
-        });
         getLogger().info("XmasGames запущен");
     }
 }
