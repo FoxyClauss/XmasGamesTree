@@ -1,4 +1,4 @@
-package org.foxyclaus.xmas;
+package org.foxyclaus.xmas.tree;
 
 import com.sk89q.worldedit.EditSession;
 import com.sk89q.worldedit.WorldEdit;

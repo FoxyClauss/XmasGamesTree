@@ -1,4 +1,4 @@
-package org.foxyclaus.xmas;
+package org.foxyclaus.xmas.tree;
 
 import org.bukkit.event.Event;
 import org.bukkit.event.HandlerList;

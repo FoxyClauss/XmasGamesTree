@@ -1,18 +1,16 @@
 name: XmasGames
 version: '${version}'
 
-main: org.foxyclaus.xmas.XmasGamesTree
+main: org.foxyclaus.xmas.XmasGames
 api-version: '1.21.1'
 load: POSTWORLD
 description: Новогодние мини-игры
 
 depend: [WorldEdit]
 commands:
-    ping:
-        description: Проверка плагина
     xmas:
-        description: Управление новогодними ёлками
-        usage: /xmas <list|info|set|reset|givetoy|delete|fill|reload|regen|chests|addchest|delchest>
+        description: Управление ивентами
+        usage: /xmas <list | info | set | reset | givetoy | delete | chests | regen | fill | reload | addchest | addpremiumchest | delchest>
 permissions:
     xmas.admin:
         description: Админские подкоманды /xmas

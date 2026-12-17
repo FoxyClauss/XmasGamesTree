@@ -1,4 +1,4 @@
-package org.foxyclaus.xmas;
+package org.foxyclaus.xmas.tree;
 
 import com.sk89q.worldedit.extent.clipboard.Clipboard;
 import org.bukkit.Location;
