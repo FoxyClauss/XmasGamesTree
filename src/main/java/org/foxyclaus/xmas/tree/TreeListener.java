@@ -1,4 +1,4 @@
-package org.foxyclaus.xmas;
+package org.foxyclaus.xmas.tree;
 
 import net.kyori.adventure.text.Component;
 import net.kyori.adventure.text.format.NamedTextColor;
@@ -17,14 +17,14 @@ import org.bukkit.inventory.PlayerInventory;
 import org.bukkit.scoreboard.Team;
 
 public class TreeListener implements Listener {
-    private static final double RADIUS = 5;
+    static final double RADIUS = 4.5;
     private final TreeManager manager;
 
     public TreeListener(TreeManager manager) { this.manager = manager; }
 
     @EventHandler
     public void onMove(PlayerMoveEvent e) {
-        if (!e.hasChangedBlock()) return;
+        if (!e.hasChangedBlock()) return;   // реагируем только на смену блока
 
         Player p = e.getPlayer();
         Team team = Bukkit.getScoreboardManager().getMainScoreboard().getEntryTeam(p.getName());
@@ -98,7 +98,7 @@ public class TreeListener implements Listener {
     }
 
     private static Component prefix() {
-        return Component.text("[Server] ", NamedTextColor.RED, TextDecoration.BOLD);
+        return Component.text("[XMAS] ", NamedTextColor.RED, TextDecoration.BOLD);
     }
 
     private static Component gray(String text) {

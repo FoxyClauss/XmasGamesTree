@@ -1,4 +1,4 @@
-package org.foxyclaus.xmas;
+package org.foxyclaus.xmas.tree;
 
 import org.bukkit.Bukkit;
 import org.bukkit.Location;
@@ -8,7 +8,7 @@ import java.util.TreeMap;
 
 public class TreeManager {
     // пороги игрушек для 1, 2, 3 уровня
-    public static final int[] THRESHOLDS = {12, 18, 25};
+    public static final int[] THRESHOLDS = {10, 15, 20};
 
     private final Map<String, Tree> trees = new TreeMap<>();
 

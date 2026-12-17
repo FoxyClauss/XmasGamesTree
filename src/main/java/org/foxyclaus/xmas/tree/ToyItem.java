@@ -1,4 +1,4 @@
-package org.foxyclaus.xmas;
+package org.foxyclaus.xmas.tree;
 
 import com.destroystokyo.paper.profile.PlayerProfile;
 import com.destroystokyo.paper.profile.ProfileProperty;
@@ -17,7 +17,6 @@ import java.util.List;
 import java.util.UUID;
 
 public final class ToyItem {
-    // Голова в виде подарка
     private static final UUID HEAD_ID = new UUID(
             ((long) -477148720 << 32) | (1806572179 & 0xffffffffL),
             ((long) -351902955 << 32) | (1787144623 & 0xffffffffL));
@@ -41,6 +40,11 @@ public final class ToyItem {
         meta.displayName(Component.text("Игрушка для елки", NamedTextColor.GOLD)
                 .decorate(TextDecoration.BOLD, TextDecoration.UNDERLINED)
                 .decoration(TextDecoration.ITALIC, false));
+        meta.lore(List.of(
+                Component.text("Head ID: 5205", NamedTextColor.GRAY)
+                        .decoration(TextDecoration.ITALIC, false),
+                Component.text("mcheads.ru", NamedTextColor.BLUE)
+                        .decoration(TextDecoration.ITALIC, false)));
 
         meta.getPersistentDataContainer().set(key, PersistentDataType.BYTE, (byte) 1);
         item.setItemMeta(meta);
